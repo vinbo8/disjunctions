@@ -1,7 +1,7 @@
 ---
 title: "Socialising Digital Infrastructure"
 date: 2026-11-05
-genre: essay
+genre: report 
 issue: 2
 draft: false 
 authors: 
