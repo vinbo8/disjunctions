@@ -1,5 +1,5 @@
 ---
-title: "Co-opting Transitions"
+title: "Co-opted Transitions"
 date: 2026-11-20
 genre: essay
 issue: 2
