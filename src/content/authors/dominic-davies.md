@@ -1,0 +1,4 @@
+---
+name: Dominic Davies
+---
+Dominic Davies is Reader in English at City St George's, University of London. His most recent trade book is _The Broken Promise of Infrastructure_ (2023), which connects infrastructure to histories of empire and nationalism, and to cultures of place and belonging, both in Britain and across the post-imperial world. He has written for _Tribune_, _Red Pepper_, _The Break—Down_, and _The Conversation_, and he has appeared on _Novara FM_ and _Material Crimes_. He is also co-host of _Thinking Through Infrastructure_, a regular podcast and monthly radio show on Resonance 104.4 FM.
