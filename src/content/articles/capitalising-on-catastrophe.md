@@ -1,5 +1,5 @@
 ---
-title: "Capitalising on Apocalypse"
+title: "Capitalising on Catastrophe"
 date: 2026-12-02
 genre: essay
 draft: false 
