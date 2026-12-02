@@ -1,0 +1,4 @@
+---
+name: Alberto Toscano
+---
+Alberto Toscano is the author of _Communism in Philosophy: Essays on Alain Badiou and Toni Negri_ (2025), _Late Fascism: Race, Capitalism and the Politics of Crisis_ (2023), _Terms of Disorder: Keywords of an Interregnum_ (2023), _Fanaticism: On the Uses of an Idea_ (2017, 2nd ed) and _Cartographies of the Absolute_ (with J. Kinkle, 2015). He is the co-editor, with B. Noys, of Georges Bataille’s _Critical Essays_ (3 vols, 2023-) and — with S. Bromberg, S. Farris and B. Skeggs — of _The SAGE Handbook of Marxism_ (2022). He edits the series _Seagull Essays_ and _The Italian List for Seagull Books_, and is a columnist for _In These Times_. He has translated books by Franco Fortini, Furio Jesi, Alain Badiou, Giorgio Agamben, Gianni Carchia and Antonio Negri.
