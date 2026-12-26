@@ -1,5 +1,5 @@
 ---
-title: "Craig Venter's Neoliberal Life"
+title: "Craig Venter’s Neoliberal Life"
 date: 2026-06-22
 genre: essay
 draft: false
